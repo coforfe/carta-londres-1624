@@ -1,0 +1,19 @@
+{
+ "prueba": 2,
+ "pregunta": "¿Van por filas las sílabas escritas de la carta de 1624?",
+ "medida": "ventaja: mejor nota de 12 búsquedas con filas menos la mejor de 36 barajadas (3 tandas de 12)",
+ "si": "ventaja mayor de 0,20 en el caso a o en el b",
+ "no": "0,20 o menos en los dos",
+ "espero": "que vayan por filas",
+ "calibracion": "a: se ve 12/12, falsas alarmas 1/12 con umbral 0,10 y 0 con 0,20; b: 5/6, falsas 0",
+ "ya_visto": "frecuencias y parejas de signos de las líneas no reservadas; ninguna búsqueda en la carta",
+ "registrada": "2026-12-25T17:00:10",
+ "huellas": {
+  "analisis/prueba_filas.py": "f4701ddb7e9002578aa38fe87fbb4571a30ed9dd9721eb9582e8ccae2257da61",
+  "analisis/carta.py": "37e6dd843ceb8b49d56ce930ce915995a6fcebb72630b73fcc1c2e394a135c66",
+  "analisis/buscador_filas.py": "9ba2275f6d3f89e5c5d2fbf53392ad1c43b32004b54c0fecbc2d3e5e3de692ed",
+  "resultados/transcripcion_v1.txt": "47acd752379044daa8cfdc81a9614e7efae30235406891bb29d2359503c0b112",
+  "resultados/prueba_filas_calibrar_a.json": "d7a2bb35355eed77ddb03ccd7046a7701438350601d4f03495b46e29a9450f9a",
+  "resultados/prueba_filas_calibrar_b.json": "e9deb234c204905274676e67f71956bfab050e49c1bbe058b969961bd81a76c3"
+ }
+}

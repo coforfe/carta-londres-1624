@@ -1,0 +1,20 @@
+{
+ "valores_clave": 150,
+ "signos_no_reservados": 687,
+ "cobertura_sin_sa": 0.435,
+ "cobertura_ja_es_sa": 0.457,
+ "control_positivo": {
+  "pasan": 40,
+  "de": 40,
+  "z_min": 3.61,
+  "z_med": 5.68,
+  "z_max": 6.93
+ },
+ "control_negativo": {
+  "pasan": 1,
+  "de": 40,
+  "z_min": -1.89,
+  "z_med": 0.01,
+  "z_max": 2.07
+ }
+}

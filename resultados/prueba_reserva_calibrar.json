@@ -1,0 +1,19 @@
+{
+ "tabla_en_tramos_ya_usados": [
+  0.99,
+  1.01,
+  0.96,
+  0.99,
+  0.93,
+  1.01
+ ],
+ "tabla_equivocada_en_los_mismos": [
+  0.22,
+  0.18,
+  0.22,
+  0.15,
+  0.26,
+  0.19
+ ],
+ "leidos_en_lo_usado": 0.913
+}

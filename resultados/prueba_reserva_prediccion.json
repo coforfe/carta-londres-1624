@@ -1,0 +1,18 @@
+{
+ "prueba": 3,
+ "pregunta": "¿La tabla cerrada da castellano en las líneas 21 a 30 del f. 235v, que no se usaron?",
+ "si": "conserva 0,60 o más y p menor de 0,001",
+ "no": "cualquier otro caso",
+ "espero": "que sí, con conserva entre 0,7 y 1, y 80 % o más de los signos leídos",
+ "calibracion": "tablas equivocadas: 0,26 como mucho en 120; la tabla en tramos ya usados: 0,93 a 1,01 (no es independiente)",
+ "advertencia": "la reserva la transcribió el mismo lector antes de tener ninguna clave; no se ha leído con ninguna tabla ni se han mirado sus frecuencias desde entonces, salvo la clave de 1622 según su reserva.md",
+ "una_sola_vez": true,
+ "registrada": "2026-12-25T17:07:06",
+ "huellas": {
+  "analisis/prueba_reserva.py": "f0507c76c7092a6bc61c545b71f9a9f1bde68a309d2325203e5d38edf7381886",
+  "analisis/tabla_1624.py": "e2280632345a0f84393cc1fda9733e1afeeee730ace32fa2e80cae8c9264d469",
+  "analisis/carta.py": "37e6dd843ceb8b49d56ce930ce915995a6fcebb72630b73fcc1c2e394a135c66",
+  "resultados/transcripcion_v1.txt": "47acd752379044daa8cfdc81a9614e7efae30235406891bb29d2359503c0b112",
+  "resultados/prueba_reserva_calibrar.json": "1cea149a2c20648358815e7162d6ebae1b3e9752ef70d68ad265bd8d51825957"
+ }
+}

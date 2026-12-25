@@ -1,0 +1,16 @@
+{
+ "prueba": 1,
+ "registrada": "2026-12-25T16:49:22",
+ "pregunta": "¿Sirve la clave de Coloma de 1622 tal como está en la carta de 1624?",
+ "criterio_si": "p <= 0.01 y z >= 3 en la lectura literal o en la lectura ja=sa (dos intentos: p <= 0.005 en al menos una)",
+ "criterio_no": "si ninguna llega: no es la misma tabla. z entre 2 y 3: dudoso, no cuenta como sí",
+ "espero": "que no sirva: 43-46 % de los signos existen en la clave, y faltan familias enteras (en, el, al, lan, he, ed...)",
+ "calibracion": "positivo 40/40 (z minima 3.61); negativo 1/40",
+ "huellas": {
+  "analisis/prueba_clave1622.py": "d883cd9f8c2822b80c552780ae869b4540e581ebc6cb70e94823316a42e274d3",
+  "resultados/transcripcion_v1.txt": "47acd752379044daa8cfdc81a9614e7efae30235406891bb29d2359503c0b112",
+  "analisis/reserva.md": "3c9bb99b1a9c22910f3654830204d792fcaece1999ee8cf1332c7cbf19fd0ad1",
+  "datos/raw/coloma1622/key.tsv": "d35e296f35d6569c3ca8c73562a9c15f2cb00243e8e655d6d7e776ce8f0e222f",
+  "resultados/prueba_clave1622_calibrar.json": "5e6b7add443e006eaa8d9403c81cbe4f5926d5bf32081cae55526f6a74ae84b8"
+ }
+}
