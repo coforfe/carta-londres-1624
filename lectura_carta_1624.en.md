@@ -8,23 +8,23 @@ Second edition: the transcription was rechecked against the photographs by the s
 
 ## What can be understood so far
 
-Modern spelling, with punctuation added. "[…]" is what is not read; "(?)", what is doubtful. The general sense is **inferred**; the translation is literal and as broken as the Spanish. An asterisk marks the ten lines set aside for test 3.
+Modern spelling, with punctuation added. "[…]" is what is not read; letters in [ ] are completed or amended; "(?)", what is doubtful. The general sense is **inferred**; the translation is literal and as broken as the Spanish. An asterisk marks the ten lines set aside for test 3.
 
 | Lines | Spanish | English |
 |:---:|:---|:---|
 | 235r.6-8 | «…si descargara su conciencia en pintar estas cosas, que (?) son, y en pedir venganza…» | …if he were to unburden his conscience in painting these things, that (?) are, and in asking for vengeance… |
 | 235r.12 – 235v.1 | «…y es cosa [que] se admira ver la libertad (?) de las plumas con [que] se atreven a usar tan alto…» | …and it is a thing [that] one marvels at, to see the liberty (?) of the pens with [which] they dare to use so high… |
-| 235v.2-5 | «…fiados en las […] ni [h]asta ahora han concluido, ni por ventura conclui[rán] […] sus subsidios…» | …trusting in the […] nor until now have they concluded, nor perchance will they conclu[de] […] their subsidies… |
-| 235v.6-8 | «…se ha dado; este (?) si llaman clero, no llega a dos millones [y] (?) medio…» | …has been given; this (?), if they call clergy, does not reach two millions [and] (?) a half… |
+| 235v.2-5 | «…fiados en las […] ni [h]asta ahora han concluido, ni por v[en]tura conclui[rán] […] su[b]sidios…» | …trusting in the […] nor until now have they concluded, nor perchance will they conclu[de] […] subsidies… |
+| 235v.6-8 | «…se ha dado; este (?) si llaman clero, no llega a dos mi[ll]ones, no medio…» | …has been given; this (?), if they call clergy, does not reach two mi[ll]ions, not a half… |
 | 235v.9-11 | «…que a nosotros […] estuviésemos con la libertad (?) que […]s…» | …that we […] should be with the liberty (?) that […]… |
-| 235v.12-13 | «…es pasar por alto la […] que nos ha dado su temeridad…» | …is to pass over the […] that their temerity has given us… |
+| 235v.12-13 | «…pasar por alto la […] qu[e] nos ha dado su temeridad…» | …to pass over the […] that their temerity has given us… |
 | 235v.18-20 | «…me confieso por más apto para ser empleado en […] que (?) h[a] (?) menester…» | …I confess myself better suited to be employed in […] that (?) there is (?) need… |
-| 235v.20-22* | «…juzgar si […] o no […], si al fin se ha de […] escusar…» | …to judge whether […] or not […], if in the end it is to be […] avoided… |
-| 235v.23-26* | «…aguardar que (?) a los […]s les convenga […] engañarles por la mano, ya que […] los vemos sin ellos, sin medios para defenderse…» | …to wait for (?) it to suit the […] […] to deceive them beforehand, since […] we see them without them, without means to defend themselves… |
-| 235v.27-30* | «…la […] intención se ha mostrado […], antes que (?) a […] libertad (?) se le hace contra su natural incli[nación]…» | …the […] intention has been shown […], before (?) […] liberty (?) is done to him/them against their natural incli[nation]… |
-| 236r.1-5 | «…los más peligrosos, y su […] privado nos habría de animar a nosotros para […] que (?) la pusilanimidad […], y en […]s la ingratitud y atrevimiento…» | …the most dangerous, and his […] favourite ought to encourage us to […] that (?) pusillanimity […], and in […] ingratitude and insolence… |
-| 236r.6-8 | «…sobre esta [y] (?) otras materias nos dijo pocos días ha don Francis Cottington (?)» | …on this [and] (?) other matters don Francis Cottington (?) told us a few days ago |
-| 236v.1-5 | (en claro: «tan ruin compañía como la mía,») «que […]ría y hablarles en tan diferente lenguaje, no serles [mol]esto mi conversación, que lo han publicado y lo publican;» (sigue en claro: «a la verdad nunca han oído de mí lisonjas, sino verdades llanas…») | (in clear: "such poor company as mine,") "that […] and to speak to them in so different a language, my conversation not being irksome (?) to them, for they have published it and publish it;" (then in clear: "in truth they have never heard flattery from me, but plain truths…") |
+| 235v.20-22* | «…[j]uzgar si […] o no […], si al fin se ha de […] escusar…» | …to [j]udge whether […] or not […], if in the end it is to be […] avoided… |
+| 235v.23-26* | «…aguardar que (?) a los […]s les co[n]venga […] engañarles por la ma[no], ya que […] los vemos sin [e]llos, sin medios para defenderse…» | …to wait for (?) it to suit the […] […] to deceive them beforeha[nd], since […] we see them without them, without means to defend themselves… |
+| 235v.27-30* | «…la […] intención se ha mostra[d]o […], antes que (?) a […] libertad (?) se le h[a]ce contra su natural incli[nación]…» | …the […] intention has been shown […], before (?) […] liberty (?) is done to him/them against their natural incli[nation]… |
+| 236r.1-5 | «…los más peligrosos, y su […] no (?) privado nos [h]a[b]ría (?) de animar a nosotros para […] que (?) la pusilanimidad […], y en […]s la ingratitud y atrevimien[t]o…» | …the most dangerous, and his […] not (?) favourite ought (?) to encourage us to […] that (?) pusillanimity […], and in […] ingratitude and insolence… |
+| 236r.6-8 | «…sobre esta, no (?) otr[a]s materias, nos dijo pocos días ha […] don [F]rancis Cottin[g]ton (?)» | …on this, not (?) other matters, don [F]rancis Cottin[g]ton (?) told us a few days ago […] |
+| 236v.1-5 | (en claro: «tan ruin compañía como la mía,») «que […]ría y hablarles en tan diferente lenguaje, no serles [mol]esto mi conversación, que lo [h]an publicado y lo publican;» (sigue en claro: «a la verdad nunca han oído de mí lisonjas, sino verdades llanas…») | (in clear: "such poor company as mine,") "that […] and to speak to them in so different a language, my conversation not being irksome (?) to them, for they have published it and publish it;" (then in clear: "in truth they have never heard flattery from me, but plain truths…") |
 
 The last passage joins without a break the text in clear before and after it.
 

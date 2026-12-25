@@ -8,7 +8,7 @@
 
 ## Executive summary
 
-*Last updated: 25 December 2026, after test 3 and the recheck of the transcription.*
+*Last updated: 25 December 2026, after test 3, the recheck of the transcription and a correction of the passages.*
 
 On 2 July 1624 the Spanish ambassador in London, Carlos Coloma according to the library's record, wrote to the Count-Duke of Olivares. Much of the letter is in the cipher writing that embassies used. It is kept at the Biblioteca Nacional de España (Mss/9373, ff. 235-236v). We looked online for earlier readings, not exhaustively, and found none; archives have not been searched.
 
@@ -24,7 +24,7 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 - **It is not the key Coloma used in 1622** (test 1).
 - **The written syllables go in rows:** the consonants change and the vowel is kept. *San, sen, sin, son, sun* are *la, le, li, lo, lu* (test 2).
 - **The key works on text that was not used to make it.** On the ten lines set aside it keeps 89% of its advantage; 60% was required, and the wrong tables of the calibration reached 26% at most (test 3).
-- **The end joins the text in clear.** The cipher ends with "…que lo han publicado y lo publican" (for they have published it and publish it) and the letter goes on, without cipher: "in truth they have never heard flattery from me, but plain truths".
+- **The end joins the text in clear.** The cipher ends with "…que lo [h]an publicado y lo publican" (for they have published it and publish it) and the letter goes on, without cipher: "in truth they have never heard flattery from me, but plain truths".
 
 ### What we do not know
 
@@ -37,24 +37,24 @@ It is a sister project of [the London letter of 1687](https://github.com/coforfe
 
 ## What can be understood, in Spanish and English
 
-Modern spelling, with punctuation added. "[…]" is what is not read; "(?)", what is doubtful. The asterisk marks the ten lines set aside. The translation is literal, as broken as the original. Reading by a Claude model, without expert review.
+Modern spelling, with punctuation added. "[…]" is what is not read; letters in [ ] are completed or amended; "(?)", what is doubtful. The asterisk marks the ten lines set aside. The translation is literal, as broken as the original. Reading by a Claude model, without expert review.
 
 <!-- fragmentos -->
 | Lines | Spanish | English |
 |:---:|:---|:---|
 | 235r.6-8 | «…si descargara su conciencia en pintar estas cosas, que (?) son, y en pedir venganza…» | …if he were to unburden his conscience in painting these things, that (?) are, and in asking for vengeance… |
 | 235r.12 – 235v.1 | «…y es cosa [que] se admira ver la libertad (?) de las plumas con [que] se atreven a usar tan alto…» | …and it is a thing [that] one marvels at, to see the liberty (?) of the pens with [which] they dare to use so high… |
-| 235v.2-5 | «…fiados en las […] ni [h]asta ahora han concluido, ni por ventura conclui[rán] […] sus subsidios…» | …trusting in the […] nor until now have they concluded, nor perchance will they conclu[de] […] their subsidies… |
-| 235v.6-8 | «…se ha dado; este (?) si llaman clero, no llega a dos millones [y] (?) medio…» | …has been given; this (?), if they call clergy, does not reach two millions [and] (?) a half… |
+| 235v.2-5 | «…fiados en las […] ni [h]asta ahora han concluido, ni por v[en]tura conclui[rán] […] su[b]sidios…» | …trusting in the […] nor until now have they concluded, nor perchance will they conclu[de] […] subsidies… |
+| 235v.6-8 | «…se ha dado; este (?) si llaman clero, no llega a dos mi[ll]ones, no medio…» | …has been given; this (?), if they call clergy, does not reach two mi[ll]ions, not a half… |
 | 235v.9-11 | «…que a nosotros […] estuviésemos con la libertad (?) que […]s…» | …that we […] should be with the liberty (?) that […]… |
-| 235v.12-13 | «…es pasar por alto la […] que nos ha dado su temeridad…» | …is to pass over the […] that their temerity has given us… |
+| 235v.12-13 | «…pasar por alto la […] qu[e] nos ha dado su temeridad…» | …to pass over the […] that their temerity has given us… |
 | 235v.18-20 | «…me confieso por más apto para ser empleado en […] que (?) h[a] (?) menester…» | …I confess myself better suited to be employed in […] that (?) there is (?) need… |
-| 235v.20-22* | «…juzgar si […] o no […], si al fin se ha de […] escusar…» | …to judge whether […] or not […], if in the end it is to be […] avoided… |
-| 235v.23-26* | «…aguardar que (?) a los […]s les convenga […] engañarles por la mano, ya que […] los vemos sin ellos, sin medios para defenderse…» | …to wait for (?) it to suit the […] […] to deceive them beforehand, since […] we see them without them, without means to defend themselves… |
-| 235v.27-30* | «…la […] intención se ha mostrado […], antes que (?) a […] libertad (?) se le hace contra su natural incli[nación]…» | …the […] intention has been shown […], before (?) […] liberty (?) is done to him/them against their natural incli[nation]… |
-| 236r.1-5 | «…los más peligrosos, y su […] privado nos habría de animar a nosotros para […] que (?) la pusilanimidad […], y en […]s la ingratitud y atrevimiento…» | …the most dangerous, and his […] favourite ought to encourage us to […] that (?) pusillanimity […], and in […] ingratitude and insolence… |
-| 236r.6-8 | «…sobre esta [y] (?) otras materias nos dijo pocos días ha don Francis Cottington (?)» | …on this [and] (?) other matters don Francis Cottington (?) told us a few days ago |
-| 236v.1-5 | (en claro: «tan ruin compañía como la mía,») «que […]ría y hablarles en tan diferente lenguaje, no serles [mol]esto mi conversación, que lo han publicado y lo publican;» (sigue en claro: «a la verdad nunca han oído de mí lisonjas, sino verdades llanas…») | (in clear: "such poor company as mine,") "that […] and to speak to them in so different a language, my conversation not being irksome (?) to them, for they have published it and publish it;" (then in clear: "in truth they have never heard flattery from me, but plain truths…") |
+| 235v.20-22* | «…[j]uzgar si […] o no […], si al fin se ha de […] escusar…» | …to [j]udge whether […] or not […], if in the end it is to be […] avoided… |
+| 235v.23-26* | «…aguardar que (?) a los […]s les co[n]venga […] engañarles por la ma[no], ya que […] los vemos sin [e]llos, sin medios para defenderse…» | …to wait for (?) it to suit the […] […] to deceive them beforeha[nd], since […] we see them without them, without means to defend themselves… |
+| 235v.27-30* | «…la […] intención se ha mostra[d]o […], antes que (?) a […] libertad (?) se le h[a]ce contra su natural incli[nación]…» | …the […] intention has been shown […], before (?) […] liberty (?) is done to him/them against their natural incli[nation]… |
+| 236r.1-5 | «…los más peligrosos, y su […] no (?) privado nos [h]a[b]ría (?) de animar a nosotros para […] que (?) la pusilanimidad […], y en […]s la ingratitud y atrevimien[t]o…» | …the most dangerous, and his […] not (?) favourite ought (?) to encourage us to […] that (?) pusillanimity […], and in […] ingratitude and insolence… |
+| 236r.6-8 | «…sobre esta, no (?) otr[a]s materias, nos dijo pocos días ha […] don [F]rancis Cottin[g]ton (?)» | …on this, not (?) other matters, don [F]rancis Cottin[g]ton (?) told us a few days ago […] |
+| 236v.1-5 | (en claro: «tan ruin compañía como la mía,») «que […]ría y hablarles en tan diferente lenguaje, no serles [mol]esto mi conversación, que lo [h]an publicado y lo publican;» (sigue en claro: «a la verdad nunca han oído de mí lisonjas, sino verdades llanas…») | (in clear: "such poor company as mine,") "that […] and to speak to them in so different a language, my conversation not being irksome (?) to them, for they have published it and publish it;" (then in clear: "in truth they have never heard flattery from me, but plain truths…") |
 
 <!-- /fragmentos -->
 
@@ -157,6 +157,18 @@ How the signs are written here: `_xo_`, underlined; `^`, a t-shaped stroke above
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below, as they were written.*
+
+---
+
+### Correction of the passages · 25 December 2026
+
+![Line of the letter with the value of each sign below: "ingratitud ya treuimienlo"](docs/img/clave_atrevimiento.jpg)
+
+*Folio 236r, line 5. It can be understood as "ingratitud y atrevimiento" (ingratitude and insolence), but the last sign stands for "lo", not "to": that is why we now write "atrevimien[t]o". Photo: Biblioteca Nacional de España, Mss/9373, CC BY 4.0; cropped, with the values added.*
+
+- **Letters we had supplied without saying so are now marked,** as in "v[en]tura", "mi[ll]ones" or "atrevimien[t]o". Some are missing in the cipher and others look like slips by whoever enciphered it.
+- **Three passages now stay closer to the cipher:** where we wrote "[y] medio" (and a half) it says "no medio" (not a half); the "sus" (their) before "subsidios" was one word too many; and we had skipped a "no" before "privado" (favourite).
+- **The key, the transcription and the tests do not change.**
 
 ---
 
