@@ -2,6 +2,8 @@
 
 [English](README.md) · **Español**
 
+**Parte de la serie [Cartas en clave, 1530-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1624).
+
 > **Estado: la clave está encontrada y la parte cifrada se entiende a trozos.** La tabla de signos se cerró con unas líneas y funcionó en otras diez que se habían guardado aparte. Quedan 49 signos sin leer, y falta que la revise una persona experta. [Aquí está la lectura, línea a línea](lectura_carta_1624.md).
 
 **Ir a:** [Lo que se entiende](#lo-que-se-entiende-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
