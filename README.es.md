@@ -6,7 +6,7 @@
 
 > **Estado: la clave está encontrada y la parte cifrada se entiende a trozos.** La tabla de signos se cerró con unas líneas y funcionó en otras diez que se habían guardado aparte. Quedan 49 signos sin leer, y falta que la revise una persona experta. [Aquí está la lectura, línea a línea](lectura_carta_1624.md).
 
-**Ir a:** [Lo que se entiende](#lo-que-se-entiende-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
+**Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Lo que se entiende](#lo-que-se-entiende-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
 
@@ -36,6 +36,39 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 - **Cuánto falla la transcripción.** La hizo y la repasó el mismo lector, un modelo de Claude.
 
 Es un proyecto hermano de [la carta de Londres de 1687](https://github.com/coforfe/carta-londres-1687), las [pruebas del manuscrito Voynich](https://github.com/coforfe/voynich-decipherment-tests) y el [Libro Mudo del Sacromonte](https://github.com/coforfe/libro-mudo-sacromonte), con el mismo método: controles, predicciones escritas antes de mirar y procedencia de cada archivo externo.
+
+<!-- contexto -->
+## Contexto histórico y personajes
+
+**Por qué se escribió.** El plan de casar al príncipe de Gales con la infanta María había fracasado en 1623. En la primavera de 1624 el Parlamento aprobó dinero para una guerra y el rey Jacobo I dio por rotos los tratados con España.
+
+**Qué preocupaba.** La guerra parecía cercana y los embajadores españoles vivían rodeados de hostilidad, enfrentados al favorito, el duque de Buckingham. La cifra habla de subsidios, del clero, de «la ingratitud y atrevimiento» y de gente «sin medios para defenderse». Que todo se refiera a esa ruptura es inferido.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Carlos_Coloma,_engraved_by_Paulus_Pontius_after_Anthony_van_Dyck.jpg"><img src="docs/img/retratos/1624_carlos_coloma.jpg" width="110" alt="Retrato de Carlos Coloma"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_Coloma">Carlos Coloma</a></b><br>escribe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Conde-Duque_de_Olivares.jpg"><img src="docs/img/retratos/1624_olivares.jpg" width="110" alt="Retrato de El conde-duque de Olivares"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Conde-duque_de_Olivares">El conde-duque de Olivares</a></b><br>recibe</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Carlos Coloma](https://es.wikipedia.org/wiki/Carlos_Coloma)**, militar y embajador, según la ficha de la Biblioteca.
+- *Recibe:* el **[conde-duque de Olivares](https://es.wikipedia.org/wiki/Conde-duque_de_Olivares)**, ministro principal de Felipe IV.
+- *Se menciona a:* **[Francis Cottington](https://es.wikipedia.org/wiki/Francis_Cottington)**, diplomático inglés que conocía bien España (lectura dudosa).
+
+*Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
+
+<details><summary><b>Retratos: autores, fechas y licencias</b></summary>
+
+Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.
+
+- **Carlos Coloma:** grabado de Paulus Pontius según Van Dyck, antes de 1658. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Carlos_Coloma,_engraved_by_Paulus_Pontius_after_Anthony_van_Dyck.jpg)
+- **El conde-duque de Olivares:** Diego Velázquez, 1638. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Conde-Duque_de_Olivares.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## Lo que se entiende, en español y en inglés
 
@@ -254,3 +287,4 @@ Los análisis se escribieron y ejecutaron con ayuda de Claude (Anthropic) como a
 - **Código** (`analisis/`): [MIT](LICENSE).
 - **Informes, textos, figuras y resultados:** [CC BY 4.0](LICENSE-CC-BY-4.0.md).
 - **Fotografías:** Biblioteca Nacional de España, CC BY 4.0.
+- **Retratos:** Wikimedia Commons, cada uno con la licencia que se indica en [su apartado](#contexto-histórico-y-personajes).

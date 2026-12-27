@@ -6,7 +6,7 @@
 
 > **Status: the key has been found and the enciphered part can be understood in places.** The table of signs was closed on some lines and worked on ten others that had been set aside. 49 signs remain unread, and it still needs to be reviewed by a human expert. [The line-by-line reading is here](lectura_carta_1624.en.md).
 
-**Go to:** [What can be understood](#what-can-be-understood-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What comes next](#what-comes-next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
+**Go to:** [Context and people](#historical-context-and-people) · [What can be understood](#what-can-be-understood-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What comes next](#what-comes-next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
 ## Executive summary
 
@@ -36,6 +36,39 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 - **How often the transcription is wrong.** The same reader, a Claude model, made it and rechecked it.
 
 It is a sister project of [the London letter of 1687](https://github.com/coforfe/carta-londres-1687), the [Voynich manuscript tests](https://github.com/coforfe/voynich-decipherment-tests) and the [Libro Mudo of the Sacromonte](https://github.com/coforfe/libro-mudo-sacromonte), with the same method: controls, predictions written before looking, and the provenance of every external file.
+
+<!-- contexto -->
+## Historical context and people
+
+**Why it was written.** The plan to marry the Prince of Wales to the Infanta María had failed in 1623. In the spring of 1624 Parliament voted money for a war, and King James I declared the treaties with Spain broken.
+
+**What was worrying them.** War seemed near, and the Spanish ambassadors lived amid hostility, at odds with the favourite, the Duke of Buckingham. The cipher speaks of subsidies, of the clergy, of “ingratitude and insolence” and of people “without means to defend themselves”. That all of it refers to that break is inferred.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Carlos_Coloma,_engraved_by_Paulus_Pontius_after_Anthony_van_Dyck.jpg"><img src="docs/img/retratos/1624_carlos_coloma.jpg" width="110" alt="Portrait of Carlos Coloma"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Carlos_Coloma">Carlos Coloma</a></b><br>writer</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Conde-Duque_de_Olivares.jpg"><img src="docs/img/retratos/1624_olivares.jpg" width="110" alt="Portrait of The Count-Duke of Olivares"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Gaspar_de_Guzm%C3%A1n,_Count-Duke_of_Olivares">The Count-Duke of Olivares</a></b><br>recipient</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Carlos Coloma](https://en.wikipedia.org/wiki/Carlos_Coloma)**, soldier and ambassador, according to the library's record.
+- *Recipient:* the **[Count-Duke of Olivares](https://en.wikipedia.org/wiki/Gaspar_de_Guzm%C3%A1n,_Count-Duke_of_Olivares)**, Philip IV's chief minister.
+- *Mentioned:* **[Francis Cottington](https://en.wikipedia.org/wiki/Francis_Cottington,_1st_Baron_Cottington)**, an English diplomat who knew Spain well (doubtful reading).
+
+*Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
+
+<details><summary><b>Portraits: artists, dates and licences</b></summary>
+
+The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Not all of them are from the time of the letter. Artist, date and identification are those given by Commons.
+
+- **Carlos Coloma:** engraving by Paulus Pontius after Van Dyck, before 1658. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Carlos_Coloma,_engraved_by_Paulus_Pontius_after_Anthony_van_Dyck.jpg)
+- **The Count-Duke of Olivares:** Diego Velázquez, 1638. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Conde-Duque_de_Olivares.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## What can be understood, in Spanish and English
 
@@ -254,3 +287,4 @@ The analyses were written and run with the help of Claude (Anthropic) as a progr
 - **Code** (`analisis/`): [MIT](LICENSE).
 - **Reports, texts, figures and results:** [CC BY 4.0](LICENSE-CC-BY-4.0.md).
 - **Photographs:** Biblioteca Nacional de España, CC BY 4.0.
+- **Portraits:** Wikimedia Commons, each under the licence given in [its section](#historical-context-and-people).
