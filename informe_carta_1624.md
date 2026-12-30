@@ -1,6 +1,6 @@
 # Carta de Londres de 1624 · estado y pruebas
 
-Carlos Coloma (según la ficha de la BNE) al conde-duque de Olivares, Londres, 2 de julio de 1624. BNE, Mss/9373, ff. 235-236v.
+Carlos Coloma (firma al final del f. 236v) al conde-duque de Olivares, Londres, 2 de julio de 1624. BNE, Mss/9373, ff. 235-236v.
 
 - **Transcripción (v1, 2026-12-25):** 57 líneas, 863 signos, 178 distintos, unos 30 dudosos. Un solo lector (IA).
   `resultados/transcripcion_v1.txt`, reglas en `analisis/protocolo_transcripcion.md`.
@@ -8,7 +8,10 @@ Carlos Coloma (según la ficha de la BNE) al conde-duque de Olivares, Londres, 2
   conocía la clave: no es una lectura independiente. La v1 no se toca; las pruebas 1 a 3 se hicieron con ella.
 - **Reserva:** f. 235v, líneas 21 a 30. **Abierta y gastada en la prueba 3.**
 - **Clave propia encontrada (2026-12-25):** se lee el 93 % de los signos; el 87 % con valores firmes y el resto con valores probables o conjeturas. Clave, sistema y lectura en `lectura_carta_1624.md`.
-- **Falta:** 49 signos sin valor (casi todos aparecen una vez), una lectura independiente y la revisión por una persona experta. Publicado el 2026-12-25 en https://github.com/coforfe/carta-londres-1624.
+- **Tercera edición (2026-12-30):** la clave es la cifra real de Felipe IV de 1624-1625, la tabla K8 de Brice Dudout; lo vio Andrew Sabo (Cyphersolver, aviso 4449). Transcripción v3 con quince
+  cambios vistos en la foto (`analisis/repaso_v3.md`), tabla v3 con el apoyo de cada valor (`analisis/tabla_1624_v3.py`) y división en palabras (`analisis/palabras_v3.txt`).
+  **317 de 371 palabras seguras (85,4 %);** 15 dependen de un signo visto en un solo sitio, 8 de una conjetura, 28 tienen letras tapadas o que faltan y 3, un signo sin leer.
+- **Falta:** cinco signos sin valor, una lectura independiente y la revisión por una persona experta. Publicado desde el 2026-12-25 en https://github.com/coforfe/carta-londres-1624.
 
 ### Prueba 1 · ¿Sirve la clave de Coloma de 1622 tal como está? (2026-12-25)
 
@@ -46,3 +49,16 @@ las palabras completas que salían; lo que no estaba claro se dejó sin valor. T
   defenderse», «engañarles por la mano» y «contra su natural».
 - **Límite:** la reserva la transcribió el mismo lector, aunque antes de tener ninguna clave. La prueba avala la tabla en conjunto, no cada signo raro.
 - **Visto después:** la serie 92 ca, 94 ci, 95 co pide 96 = cu, y en la reserva «es·96·sa·r» da «escusar».
+
+### Prueba 4 · ¿Caen las palabras que pide el sentido en su letra del orden alfabético? (2026-12-30)
+
+- **Scripts:** `analisis/prueba_secciones.py` · **Semilla:** 20281004
+- **Orden:** `python3 -I analisis/prueba_secciones.py . calibrar`, sellado, respuestas de los lectores en `resultados/prueba_secciones_lector{1,2,3}.json`, `... comprobar`
+- **Predicción sellada:** `resultados/prueba_secciones_prediccion.json`, commit 7344cd5, antes de lanzar a los lectores.
+- **Antes de mirar:** en la tabla de la época, 64 de 65 palabras con signo propio comparten inicial con una vecina; barajadas, 26 de media y 41 como mucho. Tres lectores (modelos de Claude que no
+  conocían la tabla ni los signos) recibieron la carta en ortografía actual con trece huecos (`resultados/prueba_secciones_texto.md`) y propusieron hasta tres palabras para cada uno. Sería «sí» si la
+  primera propuesta de cada lector cae en la sección del signo más veces que en 20.000 repartos al azar, con p < 0,001; «no», con p ≥ 0,01.
+- **Resultado:** **sí.** 17 aciertos de 39 con la primera propuesta, frente a 5,5 de media al azar (p = 0,00025); 26 de 39 contando las tres propuestas, frente a 10,9 (p = 0,00015).
+  Los tres dieron con *consejo* como primera propuesta; dos de tres, con *nuestro*, *rey*, *escudo*, *liga*, *consideración* y *castigar*. *Relación* salió en los tres, pero de segunda.
+- **Límite:** los huecos los delimitó quien ya tenía valores en la cabeza, y los lectores son de la misma familia de modelos. Avala el conjunto, no cada palabra: *sospecha* no la propuso nadie, y para
+  `108:`, que sigue sin leer, no salió ninguna palabra con *d*. *Flaqueza* y *buena* iban ya escritas en el texto que recibieron: no entran en la prueba.

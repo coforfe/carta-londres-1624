@@ -1,0 +1,59 @@
+# Lectura de la carta dividida en palabras, línea por línea, con la ortografía de la cifra (u y v son la misma letra).
+# <...> letras que no están en la cifra o quedan tapadas por el margen; [signo] sin leer; un guion al final: la palabra sigue en la línea siguiente.
+235r.1	con la poca seguridad que puede sospecharse de la
+235r.2	malicia de esta gente i de la insolenci-
+235r.3	a de los olandeses de que no se han
+235r.4	uisto pequeñas señales
+235r.5	que aunque fuera menos irritado de lo
+235r.6	que ua creo que descargara su conci-
+235r.7	encia en pintar estas cosas como
+235r.8	son i en pedir uenganza de un
+235r.9	trato tan barbaro i tan indigno que
+235r.10	tiene ofendidos hasta a nuestros maio-
+235r.11	res enemigos como lo podra V.E. uer en e-
+235r.12	sa relacion del incognito i es cosa que
+235r.13	admira uer la flaqueza de las plumas
+235r.14	con que se atreuen a uolar tan
+235v.1	alto i a ofender al maior rei del <...>
+235v.2	io fiados en las ligas que ni asta
+235v.3	agora han concluido ni por u<en>-
+235v.4	tura concluiran i en ne[ax]ros t<re>-
+235v.5	s susidios que con todos zus a<dhe>-
+235v.6	rentes i con lo que ha dado este
+235v.7	que llaman clero no llega a dos mi<ll>-
+235v.8	ones i medio de escudos [108:]dos ia <...>
+235v.9	poder obrar cosa de consideracion este año como <si>
+235v.10	a nosotros aunque estuuiesemos
+235v.11	con la flaqueza que ellos se nos uui<es>-
+235v.12	e de pasar por alto la ocasion qu<e>
+235v.13	nos ha dado su temeridad i la ue<nta>-
+235v.14	ja que lleua el que acomete aun <en>-
+235v.15	tre personas iguales en animo i e<n>
+235v.16	fuerzas no quiera dios que io lleue sobre
+235v.17	ombros el peso de aconsejar una guerra que ci-
+235v.18	erto me confieso por mas apto
+235v.19	para ser empleado en ella quando [h]<sea>
+235v.20	menester que para juzgar si conuiene
+235v.21	o no conuiene pero si al fin no se ha de [25]<poder>
+235v.22	escusar que conuiniencia ai mas <en>
+235v.23	aguardar quando a nuestros enemigos les co<n>-
+235v.24	uenga que en ganarles por la ma<no>
+235v.25	i acometellos quando los uemos sin fuerzas
+235v.26	sin medios para defenderse i no <es>
+235v.27	ta<l> la buena intencion que ha mos-
+235v.28	trato este rei para dexarle e<n>
+235v.29	paz antes la misma flaqueza que le h<a>-
+235v.30	ze contra su natural inclinacion <se>-
+236r.1	guir los consejos peligrosos de su
+236r.2	hijo i priuado nos auria de animar
+236r.3	a nosotros para castigar en el la pu-
+236r.4	silanimidad ofensiua i en ellos la
+236r.5	ingratitud i atreuimiento
+236r.6	de lo que sobre esta i otras ma-
+236r.7	terias nos dijo pocos dias ha don
+236r.8	francisco cotinton
+236v.1	que forzosamente <a>-
+236v.2	uria de hablarles en tan dife-
+236v.3	rente lenguage i serles de [_74_] <g>-
+236v.4	usto mi conuersacion como lo <h>-
+236v.5	an publicado i lo publican

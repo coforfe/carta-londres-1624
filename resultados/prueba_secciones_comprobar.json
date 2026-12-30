@@ -1,0 +1,366 @@
+{
+ "lectores": {
+  "1": {
+   "288": {
+    "propone": [
+     "carta",
+     "relacion",
+     "copia"
+    ],
+    "primera": false,
+    "alguna": true
+   },
+   "209": {
+    "propone": [
+     "nuestro",
+     "su",
+     "vuestro"
+    ],
+    "primera": true,
+    "alguna": true
+   },
+   "275": {
+    "propone": [
+     "rey",
+     "principe",
+     "monarca"
+    ],
+    "primera": true,
+    "alguna": true
+   },
+   "145": {
+    "propone": [
+     "escudo",
+     "ducado",
+     "libra"
+    ],
+    "primera": true,
+    "alguna": true
+   },
+   "108": {
+    "propone": [
+     "gastado",
+     "empeñado",
+     "consignado"
+    ],
+    "primera": false,
+    "alguna": false
+   },
+   "_60_": {
+    "propone": [
+     "tener",
+     "esperar",
+     "prometer"
+    ],
+    "primera": false,
+    "alguna": false
+   },
+   "_74_": {
+    "propone": [
+     "poco",
+     "gusto",
+     "tanto"
+    ],
+    "primera": false,
+    "alguna": true
+   },
+   "60~": {
+    "propone": [
+     "cierto",
+     "forzoso",
+     "seguro"
+    ],
+    "primera": false,
+    "alguna": true
+   },
+   "fle": {
+    "propone": [
+     "liga",
+     "alianza",
+     "confederacion"
+    ],
+    "primera": true,
+    "alguna": true
+   },
+   "hol": {
+    "propone": [
+     "consideracion",
+     "importancia",
+     "provecho"
+    ],
+    "primera": true,
+    "alguna": true
+   },
+   "hun": {
+    "propone": [
+     "consejo"
+    ],
+    "primera": true,
+    "alguna": true
+   },
+   "yul": {
+    "propone": [
+     "hijo",
+     "principe",
+     "heredero"
+    ],
+    "primera": true,
+    "alguna": true
+   },
+   "da": {
+    "propone": [
+     "castigar",
+     "vengar"
+    ],
+    "primera": true,
+    "alguna": true
+   }
+  },
+  "2": {
+   "288": {
+    "propone": [
+     "carta",
+     "relacion",
+     "copia"
+    ],
+    "primera": false,
+    "alguna": true
+   },
+   "209": {
+    "propone": [
+     "nuestro",
+     "su",
+     "vuestro"
+    ],
+    "primera": true,
+    "alguna": true
+   },
+   "275": {
+    "propone": [
+     "rey",
+     "principe",
+     "monarca"
+    ],
+    "primera": true,
+    "alguna": true
+   },
+   "145": {
+    "propone": [
+     "escudo",
+     "ducado",
+     "libra"
+    ],
+    "primera": true,
+    "alguna": true
+   },
+   "108": {
+    "propone": [
+     "gastado",
+     "consignado",
+     "empeñado"
+    ],
+    "primera": false,
+    "alguna": false
+   },
+   "_60_": {
+    "propone": [
+     "espera",
+     "fia",
+     "da"
+    ],
+    "primera": false,
+    "alguna": false
+   },
+   "_74_": {
+    "propone": [
+     "enfado",
+     "disgusto",
+     "pesadumbre"
+    ],
+    "primera": false,
+    "alguna": false
+   },
+   "60~": {
+    "propone": [
+     "forzosa",
+     "precisa",
+     "cierta"
+    ],
+    "primera": true,
+    "alguna": true
+   },
+   "fle": {
+    "propone": [
+     "liga",
+     "confederacion",
+     "flota"
+    ],
+    "primera": true,
+    "alguna": true
+   },
+   "hol": {
+    "propone": [
+     "consideracion",
+     "importancia",
+     "momento"
+    ],
+    "primera": true,
+    "alguna": true
+   },
+   "hun": {
+    "propone": [
+     "consejo"
+    ],
+    "primera": true,
+    "alguna": true
+   },
+   "yul": {
+    "propone": [
+     "valido",
+     "favorecido",
+     "favorito"
+    ],
+    "primera": false,
+    "alguna": false
+   },
+   "da": {
+    "propone": [
+     "castigar",
+     "despertar",
+     "irritar"
+    ],
+    "primera": true,
+    "alguna": true
+   }
+  },
+  "3": {
+   "288": {
+    "propone": [
+     "carta",
+     "relacion",
+     "nota"
+    ],
+    "primera": false,
+    "alguna": true
+   },
+   "209": {
+    "propone": [
+     "su",
+     "lo"
+    ],
+    "primera": false,
+    "alguna": false
+   },
+   "275": {
+    "propone": [
+     "principe",
+     "rey",
+     "monarca"
+    ],
+    "primera": false,
+    "alguna": true
+   },
+   "145": {
+    "propone": [
+     "libra",
+     "ducado",
+     "escudo"
+    ],
+    "primera": false,
+    "alguna": true
+   },
+   "108": {
+    "propone": [
+     "gastado",
+     "pagado",
+     "contado"
+    ],
+    "primera": false,
+    "alguna": false
+   },
+   "_60_": {
+    "propone": [
+     "fiar",
+     "confiar"
+    ],
+    "primera": false,
+    "alguna": false
+   },
+   "_74_": {
+    "propone": [
+     "molestia",
+     "estorbo",
+     "embarazo"
+    ],
+    "primera": false,
+    "alguna": false
+   },
+   "60~": {
+    "propone": [
+     "llano",
+     "claro",
+     "franco"
+    ],
+    "primera": false,
+    "alguna": true
+   },
+   "fle": {
+    "propone": [
+     "platica",
+     "promesa",
+     "esperanza"
+    ],
+    "primera": false,
+    "alguna": false
+   },
+   "hol": {
+    "propone": [
+     "guerra",
+     "consideracion",
+     "importancia"
+    ],
+    "primera": false,
+    "alguna": true
+   },
+   "hun": {
+    "propone": [
+     "consejo"
+    ],
+    "primera": true,
+    "alguna": true
+   },
+   "yul": {
+    "propone": [
+     "valido",
+     "favorito"
+    ],
+    "primera": false,
+    "alguna": false
+   },
+   "da": {
+    "propone": [
+     "mostrar",
+     "dar",
+     "notar"
+    ],
+    "primera": false,
+    "alguna": false
+   }
+  }
+ },
+ "aciertos (primera, alguna)": [
+  17,
+  26
+ ],
+ "de": 39,
+ "secciones barajadas, primera": {
+  "media": 5.47,
+  "máximo": 20,
+  "p": 0.00024998750062496874
+ },
+ "secciones barajadas, alguna": {
+  "media": 10.93,
+  "máximo": 27,
+  "p": 0.00014999250037498125
+ }
+}
