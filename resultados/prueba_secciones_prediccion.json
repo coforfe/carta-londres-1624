@@ -1,0 +1,14 @@
+{
+ "prueba": 4,
+ "pregunta": "¿Las palabras que tres lectores ajenos a la tabla ponen en los huecos empiezan por la letra de la sección alfabética del signo?",
+ "si": "aciertos con la primera propuesta por encima de 20.000 repartos al azar de las secciones entre los huecos, p < 0,001",
+ "no": "p >= 0,01: el sentido y la tabla no apuntan a lo mismo, y los valores sacados del sentido se quedan en conjetura",
+ "entre medias": "indicio, no prueba",
+ "limite escrito antes": "los huecos los ha delimitado quien ya proponía valores; el texto que se da a los lectores incluye las demás lecturas y puede arrastrarlos",
+ "registrada": "2026-12-30T01:47:38",
+ "huellas": {
+  "analisis/prueba_secciones.py": "9b23c24fd5ce090b78e197a7e60ee6778264c09cf0b39b8ecc2bbd312a373603",
+  "resultados/prueba_secciones_texto.md": "25116c4210dec080134e7dd4f85bcaf415ca91af7a30c9c93c6f7f60bb1fc6f0",
+  "resultados/prueba_secciones_calibrar.json": "a3f648e0a61bb8e73e664c2be74d2abfeb4ab08a80206108d554eb28c9eca70f"
+ }
+}

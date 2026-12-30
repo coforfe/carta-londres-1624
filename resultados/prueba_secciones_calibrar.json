@@ -1,0 +1,39 @@
+{
+ "palabras conocidas cuya inicial coincide con la de un vecino": {
+  "tres cifras": [
+   44,
+   44
+  ],
+  "subrayados": [
+   15,
+   15
+  ],
+  "dos cifras": [
+   5,
+   6
+  ]
+ },
+ "total": [
+  64,
+  65
+ ],
+ "con las palabras barajadas, media y máximo": [
+  25.9,
+  41
+ ],
+ "secciones de los huecos": {
+  "288": "r",
+  "209": "n",
+  "275": "cr",
+  "145": "e",
+  "108": "d",
+  "_60_": "s",
+  "_74_": "t",
+  "60~": "fg",
+  "fle": "l",
+  "hol": "c",
+  "hun": "c",
+  "yul": "gh",
+  "da": "c"
+ }
+}
